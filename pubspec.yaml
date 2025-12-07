@@ -1,0 +1,50 @@
+name: moj_termin
+description: "A new Flutter project."
+publish_to: 'none'
+
+version: 1.0.1+3
+
+environment:
+  sdk: ^3.10.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  cupertino_icons: ^1.0.8
+  url_launcher: ^6.3.0
+
+  # Firebase paketi - usklađene verzije
+  firebase_core: ^3.8.0
+  cloud_firestore: ^5.4.4
+  firebase_auth: ^5.4.4
+  firebase_storage: ^12.1.3   # storage za slike
+
+  # Slike iz galerije/kamere
+  image_picker: ^1.1.2         # picker za slike
+
+  # AUTH PROVIDERI
+  google_sign_in: ^6.2.1       # Google login
+  sign_in_with_apple: ^6.1.1   # Apple login (iOS)
+
+  # PUSH NOTIFIKACIJE
+  firebase_messaging: ^15.1.2
+  flutter_local_notifications: ^17.2.3
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  flutter_lints: ^6.0.0
+  flutter_launcher_icons: ^0.14.0
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/icon.png
+
+flutter_icons:
+  android: true
+  ios: false
+  image_path: "assets/icon.png"

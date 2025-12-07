@@ -1,0 +1,38 @@
+{
+  "flutter": {
+    "platforms": {
+      "android": {
+        "default": {
+          "projectId": "connect-bih",
+          "appId": "1:275029735306:android:833688c8d63609414dba73",
+          "fileOutput": "android/app/google-services.json"
+        }
+      },
+      "dart": {
+        "lib/firebase_options.dart": {
+          "projectId": "connect-bih",
+          "configurations": {
+            "android": "1:275029735306:android:833688c8d63609414dba73",
+            "ios": "1:275029735306:ios:9a104a802ce1b12a4dba73",
+            "macos": "1:275029735306:ios:9a104a802ce1b12a4dba73",
+            "web": "1:275029735306:web:51e4e32e1c4ca7c04dba73"
+          }
+        }
+      }
+    }
+  },
+  "functions": [
+    {
+      "source": "functions",
+      "codebase": "default",
+      "disallowLegacyRuntimeConfig": true,
+      "ignore": [
+        "node_modules",
+        ".git",
+        "firebase-debug.log",
+        "firebase-debug.*.log",
+        "*.local"
+      ]
+    }
+  ]
+}
